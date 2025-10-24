@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.leaflet-middle {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.custom-div-icon {
+  background: none;
+  border: none;
+}
+
+.marker-svg {
+  overflow: visible;
+}
+
+@keyframes blink-animation {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
